@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PL Fan Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo-strip">
+  <img src="assets/logos/arsenal.jpg" alt="Arsenal">
+  <img src="assets/logos/chelsea.jpeg" alt="Chelsea">
+  <img src="assets/logos/liverpool.jpg" alt="Liverpool">
+  <!-- keep adding all 20 -->
+</div>
+    <nav class="site-nav">
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#teams">Teams</a></li>
+        <li><a href="#fixtures">Fixtures</a></li>
+        <li><a href="#table">Table</a></li>
+      </ul>
+    </nav>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <nav>
+      <ul>
+        <li><a href="#home" class="drawer-link">Home</a></li>
+        <li><a href="#teams" class="drawer-link">Teams</a></li>
+        <li><a href="#fixtures" class="drawer-link">Fixtures</a></li>
+        <li><a href="#table" class="drawer-link">Table</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <h1>Premier League Fan Hub</h1>
+    <p>Your ultimate companion for squads, stats, fixtures & more.</p>
+    <div class="hero-actions">
+      <button id="explore-btn">⚽ Explore Teams</button>
+      <button id="fixtures-btn">📅 View Fixtures</button>
+      <button id="table-btn">📊 League Table</button>
+    </div>
+  </div>
+  <!-- Logo strip goes here -->
+</section>
+
+  <section class="team-header" id="teams">
+    <img id="team-logo" src="" alt="Team logo" />
+    <h1 id="team-name">Select a team</h1>
+  </section>
+
+  <section class="team-controls">
+    <div class="team-selector">
+      <label for="team-select"><strong>Choose a team:</strong></label>
+      <select id="team-select"></select>
+    </div>
+    <div class="search-bar">
+      <input type="text" id="search-input" placeholder="Search players by name or position..." />
+    </div>
+  </section>
+
+  <section class="squad">
+    <h2>Squad</h2>
+    <div class="squad-list" id="squad-list"></div>
+  </section>
+
+  <div class="modal" id="player-modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="close-btn" id="close-modal" aria-label="Close">&times;</button>
+      <img id="modal-photo" src="" alt="Player photo" />
+      <h2 id="modal-name">Player Name</h2>
+      <p id="modal-position">Position: —</p>
+      <p id="modal-stats">Stats: —</p>
+    </div>
+  </div>
+
+  <section class="fixtures" id="fixtures">
+    <div class="fixtures-header">
+      <h2>Gameweek <span id="gameweek-label">1</span></h2>
+      <div class="week-controls">
+        <button id="prev-week">Previous</button>
+        <button id="next-week">Next</button>
+      </div>
+    </div>
+    <ul class="fixture-list" id="fixture-list"></ul>
+  </section>
+
+  <section class="league-table" id="table">
+    <h2>Premier League Table</h2>
+    <table>
+  <thead>
+    <tr>
+      <th>Pos</th>
+      <th>Team</th>
+      <th>Played</th>
+      <th>GF</th>
+      <th>GA</th>
+      <th>GD</th>
+      <th>Points</th>
+    </tr>
+  </thead>
+  <tbody id="table-body"></tbody>
+</table>
+  </section>
+
+  <footer>
+    <p>Built with care. Looks live, runs local.</p>
+  </footer>
+
+  <script src="team.js" defer></script>
+</body>
+</html>
